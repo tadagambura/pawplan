@@ -63,7 +63,7 @@ Built on **The Progression Loop**, the portfolio's shared retention framework
 **Playful.** Celebrations, confetti, cute characters, satisfying sounds and mild comic reactions. Nothing tragic.
 
 - Fed: the pet does a happy wiggle
-- Walk logged: the pet drags the stickman along on the lead
+- Walk logged: the pet drags Kaos along on the lead
 - Treatment done: the pet puts on a tiny superhero cape
 - Pet's birthday: party hat, tail-chasing
 - Weight logged: the pet stands proudly on the scale and flexes
